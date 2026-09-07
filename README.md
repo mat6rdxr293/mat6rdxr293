@@ -41,7 +41,7 @@ For the selection round, I submitted **MatrixEducation**, a school platform with
 
 At the onsite hackathon I worked with **Team BeshTamga** on **Besh Tamga**, a 2D/2.5D media-literacy adventure game about misinformation, evidence and source verification.
 
-`Unity 6.3 LTS` `URP` `C#` `2D / 2.5D` `media literacy`
+`Unity 6.3 LTS` `URP` `C#` `2D / 2.5D` `media literacy` `International level`
 
 <a href="https://github.com/mat6rdxr293/MatrixHackathon-goethe"><b>selection-round project</b></a>
 
