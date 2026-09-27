@@ -22,6 +22,8 @@
 
 ### AIS Hackathon - 3rd place
 
+**Aktobe, Kazakhstan - 17-19 April 2026**
+
 Republican-level hackathon in Kazakhstan, with participants from across the country.
 
 We built a medical AI voice assistant for DamuMed as a Chrome extension.
