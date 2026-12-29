@@ -58,9 +58,11 @@ At the onsite hackathon I worked with **Team BeshTamga** on **Besh Tamga**, a 2D
 
 **Team MatrixAI: 10th place in Kazakhstan, 1st place in Aktobe Region and the best GPU memory result in the country - 369 MiB peak, down from about 14,350 MiB in the baseline (roughly 39x less).**
 
+I was the team leader of **MatrixAI**.
+
 The task was to make [Soup](https://github.com/MakazhanAlpamys/Soup), an open-source LLM fine-tuning tool, train faster and use less GPU memory with custom Triton kernels. The benchmark was a 4-bit LoRA fine-tune of Qwen2.5-1.5B on a single Tesla T4, with the training setup unchanged and model quality kept within 0.5% of the baseline loss.
 
-`10th in Kazakhstan` `1st in Aktobe Region` `369 MiB peak GPU memory` `Triton` `PyTorch` `CUDA` `QLoRA`
+`Team leader` `10th in Kazakhstan` `1st in Aktobe Region` `369 MiB peak GPU memory` `Triton` `PyTorch` `CUDA` `QLoRA`
 
 <a href="https://github.com/MakazhanAlpamys/soup-kernel-challenge"><b>challenge description</b></a>
 
