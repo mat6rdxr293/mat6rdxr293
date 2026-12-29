@@ -219,8 +219,8 @@ Other things I spend time on: networking, cryptography, GPU internals and electr
 ## GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mat6rdxr293&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c084fc&icon_color=a855f7&text_color=c9d1d9&ring_color=d946ef" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mat6rdxr293&layout=compact&hide_border=true&bg_color=0d1117&title_color=c084fc&text_color=c9d1d9&langs_count=8" alt="Top languages" />
+  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mat6rdxr293&theme=midnight_purple" alt="GitHub stats" />
+  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mat6rdxr293&theme=midnight_purple" alt="Top languages" />
 </p>
 
 <p align="center">
