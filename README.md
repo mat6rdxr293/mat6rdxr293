@@ -56,11 +56,11 @@ At the onsite hackathon I worked with **Team BeshTamga** on **Besh Tamga**, a 2D
 
 **Kazakhstan - 30-31 October 2026**
 
-**10th place in Kazakhstan, 1st place in our region and the best GPU memory result in the country.**
+**Team MatrixAI: 10th place in Kazakhstan, 1st place in Aktobe Region and the best GPU memory result in the country - 369 MiB peak, down from about 14,350 MiB in the baseline (roughly 39x less).**
 
 The task was to make [Soup](https://github.com/MakazhanAlpamys/Soup), an open-source LLM fine-tuning tool, train faster and use less GPU memory with custom Triton kernels. The benchmark was a 4-bit LoRA fine-tune of Qwen2.5-1.5B on a single Tesla T4, with the training setup unchanged and model quality kept within 0.5% of the baseline loss.
 
-`10th in Kazakhstan` `1st in region` `Best GPU memory result` `Triton` `PyTorch` `CUDA` `QLoRA`
+`10th in Kazakhstan` `1st in Aktobe Region` `369 MiB peak GPU memory` `Triton` `PyTorch` `CUDA` `QLoRA`
 
 <a href="https://github.com/MakazhanAlpamys/soup-kernel-challenge"><b>challenge description</b></a>
 
@@ -70,7 +70,7 @@ The task was to make [Soup](https://github.com/MakazhanAlpamys/Soup), an open-so
 
 <p align="center">
   <img src="https://img.shields.io/badge/AIS_Hackathon-Republican_level_3rd_place-d946ef?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Decentrathon_6.0-1st_in_region_%7C_best_GPU_memory-a21caf?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Decentrathon_6.0-1st_in_Aktobe_Region_%7C_369_MiB_GPU_memory-a21caf?style=for-the-badge" />
   <img src="https://img.shields.io/badge/InfoCheck-Tashkent-7c3aed?style=for-the-badge" />
   <img src="https://img.shields.io/badge/BeshTamga-Unity_6.3-6366f1?style=for-the-badge&logo=unity&logoColor=white" />
 </p>
